@@ -34,6 +34,9 @@ A small but fun pile of tooling shipped this year:
 | **Bambda Host Deduper** | Burp Suite (Montoya API) extension that generates Bambdas to deduplicate Proxy HTTP history by host, path, method or full URL. | In development |
 | **Param Error Fuzzer** | Burp Suite (Montoya API) extension that fuzzes parameters across query/body/cookies/headers/path with baseline-first error-signature detection. | In development |
 
+
+> **Standing on the shoulders of giants:** the Agartha 403 corpus in **401/403 Bypass Extension** is inspired by and adapted from [Agartha](https://github.com/volkandindar/agartha) by [Volkan Dindar](https://github.com/volkandindar).
+
 Plus private client engagements and internal tooling I can't link here. More details, release artifacts and docs live in each repository.
 
 ## 🛠️ My Tech Arsenal & Skills
